@@ -1,69 +1,70 @@
 {
   "brand": "Agilar",
+  "source": "Official Corporate Identity Brand Manual",
   "fonts": {
-    "primary": {
+    "corporate": {
       "name": "Montserrat",
       "type": "sans-serif",
       "google_fonts_url": "https://fonts.google.com/specimen/Montserrat",
-      "weights_used": [400, 600, 700, 800],
-      "usage": "Body text, navigation, labels, captions, CTA buttons, all UI text. The workhorse font of the brand."
+      "weights": [
+        "Thin (100)",
+        "Light (300)",
+        "Regular (400)",
+        "Bold (700)",
+        "ExtraBold (800)"
+      ],
+      "usage": "ALL internal communication, signage, and external communication. Body text, navigation, labels, captions, CTA buttons, presentations, newsletters. Chosen for clarity, simple style, and good readability.",
+      "official_note": "The Montserrat font family will be used for all internal communication, signage and external communication."
+    },
+    "logotype": {
+      "name": "Maven Pro",
+      "weight": "Medium",
+      "type": "sans-serif geometric",
+      "google_fonts_url": "https://fonts.google.com/specimen/Maven+Pro",
+      "usage": "EXCLUSIVELY for the logotype wordmark 'Agilar'. Do not use for any other brand communication.",
+      "official_note": "For the logotype, Agilar's brand is based on the Maven Pro typography, a dry stick typography that enhances the values of innovation, quality and experience which wanted to be associated with the brand."
+    },
+    "tagline": {
+      "name": "The Great Escape",
+      "type": "Script / Handwriting",
+      "weights": ["Regular", "Bold"],
+      "usage": "Exclusively for the brand tagline. Conveys sincerity and human connection. Makes a nod to the company's activity.",
+      "official_note": "The Great Escape belongs to the Script Fonts group, it tries to imitate the handwriting to convey a more sincere connection with the public and make it accomplice.",
+      "note": "Not a Google Font — may require licensed purchase or alternative sourcing."
     },
     "display": {
       "name": "Montagu Slab",
       "type": "serif",
       "google_fonts_url": "https://fonts.google.com/specimen/Montagu+Slab",
-      "weights_used": [400, 700],
-      "usage": "Large display headings (h2 level). Used for prominent section titles that need visual weight and contrast with the sans-serif body."
+      "weights": [400, 700],
+      "usage": "Large display headings used on the current website (not in original brand manual — added in more recent web refresh). Used for prominent section titles.",
+      "note": "This font appears on agilar.com but is not in the original brand manual. Likely added in a later iteration of the visual identity."
     }
   },
-  "fallbacks": {
-    "primary": "Montserrat, 'Montserrat Fallback', sans-serif",
-    "display": "'Montagu Slab', 'Montagu Slab Fallback', serif"
+  "hierarchy": {
+    "logo_wordmark": "Maven Pro Medium",
+    "tagline": "The Great Escape Regular/Bold",
+    "headings_web": "Montagu Slab (current site) or Montserrat ExtraBold",
+    "navigation": "Montserrat Bold/SemiBold, UPPERCASE",
+    "body": "Montserrat Regular (400)",
+    "labels_captions": "Montserrat Light or Thin",
+    "cta_buttons": "Montserrat Bold"
   },
-  "styles": {
-    "navigation": {
-      "font": "Montserrat",
-      "transform": "UPPERCASE",
-      "weight": 600,
-      "letter_spacing": "normal",
-      "size": "14px"
-    },
-    "hero_label": {
-      "font": "Montserrat",
-      "transform": "UPPERCASE",
-      "weight": 400,
-      "notes": "Small label above main hero headline"
-    },
-    "hero_headline": {
-      "font": "Montserrat",
-      "transform": "UPPERCASE",
-      "weight": 800,
-      "notes": "Main hero headline in bold uppercase"
-    },
-    "section_heading": {
-      "font": "Montagu Slab or Montserrat",
-      "weight": 700,
-      "transform": "Mixed case",
-      "notes": "Large section titles like 'We improve your Mondays'"
-    },
-    "service_title": {
-      "font": "Montserrat",
-      "transform": "UPPERCASE",
-      "weight": 700,
-      "notes": "Service names in cards — all caps bold"
-    },
-    "body": {
-      "font": "Montserrat",
-      "weight": 400,
-      "size": "16px",
-      "line_height": "1.6"
-    },
-    "stat_number": {
-      "font": "Montserrat or Montagu Slab",
-      "weight": 700,
-      "size": "large",
-      "notes": "Big numbers like 18+, 300+, 12.000"
-    }
-  },
-  "notes": "The typographic system uses a clear dual-font strategy: Montserrat for everything functional and Montagu Slab for emotive display moments. All-caps Montserrat is used extensively for headers, navigation, and service labels, giving the brand a structured, professional feel."
+  "brand_name_writing_rules": {
+    "correct": [
+      "Agilar",
+      "Agilar Spain S.L.",
+      "Agilar Spain",
+      "Agilar Benelux",
+      "Agilar Argentina"
+    ],
+    "incorrect": [
+      "AGILAR (all caps)",
+      "Agilar Spain s.l. (lowercase legal suffix)",
+      "Agilar spain (lowercase country)",
+      "agilar benelux (all lowercase)",
+      "agilar Argentina (all lowercase start)"
+    ],
+    "rule": "Always 'Agilar' with capital A and lowercase rest. Legal entity suffixes (S.L.) in uppercase."
+  }
 }

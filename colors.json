@@ -1,70 +1,120 @@
 {
   "brand": "Agilar",
+  "source": "Official Corporate Identity Brand Manual + agilar.com",
   "palette": {
     "primary": {
       "name": "Agilar Yellow",
+      "pantone": "Pantone 7548C",
       "hex": "#FFC115",
-      "rgb": "rgb(255, 193, 21)",
-      "usage": "Main brand color. Used for logo squares, section backgrounds, CTA underlines, icon fills, accent bars, and key UI elements."
+      "rgb": "R:255 G:193 B:21",
+      "cmyk": "C:0% M:25% Y:98% K:0%",
+      "usage": "THE main brand color. Logo symbol squares, large section backgrounds, icon fills, CTA underlines, accent bars. Used at full saturation in large blocks — never as a small tint."
     },
-    "primary_light": {
-      "name": "Agilar Yellow Light",
+    "black": {
+      "name": "Agilar Black",
+      "pantone": "Pantone Black 6C",
+      "hex": "#010101",
+      "rgb": "R:1 G:1 B:1",
+      "cmyk": "C:75% M:68% Y:67% K:90%",
+      "usage": "Logo wordmark, primary body text, headings, navigation. Rich black (not pure #000000)."
+    },
+    "secondary_yellow_1": {
+      "name": "Yellow Light",
+      "pantone": "Pantone 122C",
       "hex": "#FFD24F",
-      "rgb": "rgb(255, 210, 79)",
-      "usage": "Lighter variant of the primary yellow. Used for hover states and gradient elements."
+      "rgb": "R:255 G:210 B:79",
+      "cmyk": "C:0% M:16% Y:80% K:0%",
+      "usage": "Secondary/optional use. Hover states, gradient elements, soft backgrounds."
     },
-    "dark": {
-      "name": "Agilar Dark Gray",
+    "secondary_yellow_2": {
+      "name": "Yellow Pale",
+      "pantone": "Pantone 2005C",
+      "hex": "#FFE096",
+      "rgb": "R:255 G:224 B:~150",
+      "cmyk": "C:1% M:10% Y:55% K:0%",
+      "usage": "Secondary/optional. Very light yellow tint for backgrounds."
+    },
+    "secondary_yellow_3": {
+      "name": "Yellow Cream",
+      "pantone": "Pantone 7506C",
+      "hex": "#FFF1C8",
+      "rgb": "R:255 G:241 B:~200",
+      "cmyk": "C:0% M:3% Y:25% K:0%",
+      "usage": "Secondary/optional. Cream/off-white yellow for subtle warmth."
+    },
+    "secondary_gray_dark": {
+      "name": "Dark Gray",
+      "pantone": "Pantone 446C",
       "hex": "#454647",
-      "rgb": "rgb(69, 70, 71)",
-      "usage": "Dark text and background elements. Footer and secondary sections."
+      "rgb": "R:69 G:70 B:71",
+      "cmyk": "C:67% M:60% Y:58% K:42%",
+      "usage": "Footer backgrounds, secondary dark sections."
     },
-    "text": {
-      "name": "Black",
-      "hex": "#000000",
-      "rgb": "rgb(0, 0, 0)",
-      "usage": "Primary body text, headings, navigation labels, logo wordmark."
+    "secondary_gray_mid": {
+      "name": "Mid Gray",
+      "pantone": "Pantone 424C",
+      "hex": "#838384",
+      "rgb": "R:131 G:132 B:~132",
+      "cmyk": "C:51% M:42% Y:42% K:6%",
+      "usage": "Secondary text, muted labels."
+    },
+    "secondary_gray_light": {
+      "name": "Light Gray",
+      "pantone": "Pantone 420C",
+      "hex": "#C0C1C1",
+      "rgb": "R:192 G:193 B:193",
+      "cmyk": "C:25% M:19% Y:20% K:0%",
+      "usage": "Dividers, disabled states, secondary backgrounds."
     },
     "white": {
       "name": "White",
       "hex": "#FFFFFF",
-      "rgb": "rgb(255, 255, 255)",
-      "usage": "Page backgrounds, header/navbar background, text on dark or yellow backgrounds."
-    },
-    "light_gray": {
-      "name": "Light Gray",
-      "hex": "#C0C1C1",
-      "rgb": "rgb(192, 193, 193)",
-      "usage": "Secondary text, dividers, muted elements."
+      "usage": "Page backgrounds, header/navbar, text on dark or yellow backgrounds."
     },
     "background_gray": {
       "name": "Background Light Gray",
       "hex": "#F2F2F2",
-      "rgb": "rgb(242, 242, 242)",
       "usage": "Hero section background and subtle section alternation."
     }
   },
   "combinations": [
     {
       "background": "#FFC115",
-      "text": "#000000",
+      "text": "#010101",
       "usage": "Main service sections, hero areas on inner pages"
     },
     {
       "background": "#FFFFFF",
-      "text": "#000000",
+      "text": "#010101",
       "usage": "Navigation, cards, content sections"
     },
     {
       "background": "#F2F2F2",
-      "text": "#000000",
+      "text": "#010101",
       "usage": "Homepage hero section"
     },
     {
       "background": "#454647",
       "text": "#FFFFFF",
       "usage": "Footer and dark sections"
+    },
+    {
+      "background": "dark photo/color",
+      "text": "#FFFFFF",
+      "logo": "White version",
+      "usage": "Logo on dark non-corporate backgrounds"
+    },
+    {
+      "background": "light photo/color",
+      "text": "#010101",
+      "logo": "Black version",
+      "usage": "Logo on light non-corporate backgrounds"
     }
   ],
-  "notes": "The Agilar Yellow (#FFC115) is the defining color of the brand. It dominates entire page sections and is used consistently as the primary brand signal across all touchpoints. Never use it as a small accent only — it works best in large fills."
+  "rules": [
+    "Never apply the logo in incorrect colors",
+    "Never use color percentages/tints of the brand colors",
+    "The logotype color is unalterable",
+    "Secondary colors are for optional/alternative use only — the logotype itself never changes"
+  ]
 }

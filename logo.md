@@ -1,44 +1,96 @@
 # Agilar Logo
+> Source: Official Corporate Identity Brand Manual
 
 ## Structure
 The Agilar logo consists of two elements placed side by side:
+1. **Symbol / Isotype** — A modular grid of squares in Agilar Yellow
+2. **Wordmark** — "Agilar" in Maven Pro Medium
 
-1. **Symbol / Icon** — A grid of squares arranged in a 3-column pattern
-2. **Wordmark** — The text "Agilar" in a bold sans-serif typeface
+---
 
-## Symbol Description
-The symbol is a **modular grid of squares** (resembling a 3×3 grid with some cells absent), creating an asymmetric, dynamic feel. The squares are filled with **Agilar Yellow (#FFC115)**. The pattern is:
+## Symbol (Isotype)
+A grid of squares arranged in a 3-column, 3-row pattern with some cells absent, creating an asymmetric, dynamic composition. All squares filled with **Agilar Yellow (#FFC115 / Pantone 7548C)**.
 
+Approximate pattern (top-left origin):
 ```
 █ █ █
 █ █ ·
 █ · ·
 ```
+This progressive absence of squares suggests **growth, movement, and evolution** — reinforcing Agilar's themes of modularity, adaptability, and organizational building blocks.
 
-(top-right cells progressively absent, suggesting growth, movement, or an unfinished/evolving structure)
-
-This motif reinforces themes of:
-- **Modularity** and organizational building blocks
-- **Adaptability** — not a rigid full grid
-- **Progress** — the grid grows or evolves
+---
 
 ## Wordmark
 - Text: **Agilar**
-- Font: Bold sans-serif (visually similar to Montserrat Black or a geometric sans)
-- Color: **#000000** (Black) on light backgrounds
-- Case: Mixed case (capital A, lowercase gilar)
+- Font: **Maven Pro Medium** (official logotype font)
+- Color: **Agilar Black (#010101 / Pantone Black 6C)** on light backgrounds
+- Case: Mixed case — capital "A", lowercase "gilar"
+- **Never write as AGILAR or agilar**
 
-## Color Variants
-| Variant | Symbol Color | Text Color | Background |
-|---|---|---|---|
-| Default (light bg) | #FFC115 | #000000 | White / Light |
-| On yellow bg | White squares | #000000 | #FFC115 |
-| Dark bg | #FFC115 | #FFFFFF | #454647 |
+---
 
-## Usage Notes
-- The symbol appears independently in large format on the About Us hero section (white squares on yellow background, large scale)
-- The full logo (symbol + wordmark) appears in the site header/navbar
-- The symbol's grid motif is used decoratively at large scale as a page design element
+## Construction & Modulation
+The logotype uses a unit of measure **X** to ensure correct proportions on any support:
+- Total width: **17X**
+- Total height: **4.5X**
+- Symbol width: **1X** (approx)
 
-## Logo URL
-Live logo visible at: https://agilar.com/
+---
+
+## Protection Area
+A clear space equal to **1X** must be maintained on all four sides of the logo. This area must be free of any graphic elements that could interfere with legibility. Maximize this space whenever possible.
+
+---
+
+## Minimum Size
+| Medium | Minimum Size |
+|---|---|
+| Print (offset/screen) | **26mm** |
+| Digital (web/video) | **100px** |
+| Maximum | Unlimited |
+
+---
+
+## Official Logo Versions
+
+| Version | Description |
+|---|---|
+| **Main version** | Color symbol + black wordmark (preferred) |
+| **Black & white version** | All black |
+| **Negative version** | White on dark background |
+| **Tagline version** | Logo + tagline lockup |
+| **Vertical version** | Symbol stacked above wordmark |
+| **Web domain version** | agilar.com lockup |
+| **Isotype** | Symbol only (no wordmark) |
+
+---
+
+## Logo on Backgrounds
+| Background | Logo Version |
+|---|---|
+| White / light corporate | Main version (color) |
+| Agilar Yellow (#FFC115) | Black or white version |
+| Dark color background | White version |
+| Dark photography | White version |
+| Light photography | Black version |
+
+**Rule:** Always ensure maximum visibility, readability, and contrast.
+
+---
+
+## Incorrect Uses (Prohibited)
+- ❌ Incorrect color application (changing logo colors)
+- ❌ Distortion (stretching or compressing proportions)
+- ❌ Concealment (overlapping elements on the logo)
+- ❌ Incorrect typography (changing the wordmark font)
+- ❌ Incorrect spacing (ignoring the protection area)
+- ❌ Color percentages (using tints/opacity of brand colors)
+
+---
+
+## Subbrands
+Agilar has subbrand variants for regional entities:
+- Agilar Spain
+- Agilar Benelux
+- Agilar Argentina

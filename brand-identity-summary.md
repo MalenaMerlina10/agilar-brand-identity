@@ -44,11 +44,15 @@
 
 | Role | Font | Style |
 |---|---|---|
-| **Body / UI** | Montserrat | sans-serif, weights 400–800 |
-| **Display Headings** | Montagu Slab | serif, weights 400–700 |
+| **Logo wordmark** | Maven Pro Medium | geometric sans-serif — logo ONLY |
+| **Tagline** | The Great Escape | script/handwriting — tagline ONLY |
+| **All communications** | Montserrat | sans-serif, weights Thin/Light/Regular/Bold/ExtraBold |
+| **Display headings (web)** | Montagu Slab | serif — current website refresh |
 
-- Headings and navigation labels are frequently set in **ALL CAPS**
-- Both fonts are available on Google Fonts
+- Montserrat is the official corporate font for everything except the logo and tagline
+- Maven Pro is exclusive to the wordmark — never use for other purposes
+- The Great Escape is exclusive to the tagline lockup
+- Headings and navigation labels are frequently set in **ALL CAPS Montserrat**
 
 ---
 
@@ -107,9 +111,10 @@
 | File | Contents |
 |---|---|
 | `brand-identity-summary.md` | This file — complete overview |
-| `colors.json` | Full color palette with hex, RGB, usage rules |
-| `typography.json` | Font families, weights, usage per element type |
-| `logo.md` | Logo description, variants, grid symbol explanation |
+| `brand-manual-official.md` | ⭐ Full transcription of the official Corporate Identity Brand Manual |
+| `colors.json` | Full color palette with Pantone, CMYK, RGB, HEX and usage rules |
+| `typography.json` | All 4 fonts (Maven Pro, The Great Escape, Montserrat, Montagu Slab) |
+| `logo.md` | Logo construction, versions, protection area, min sizes, incorrect uses |
 | `messaging.md` | Tagline, mission, key messages, tone of voice, vocabulary |
 | `visual-style.md` | Layout, components, icons, do's & don'ts |
 | `services-navigation.md` | Full nav structure, service catalog, locations |
