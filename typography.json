@@ -1,0 +1,69 @@
+{
+  "brand": "Agilar",
+  "fonts": {
+    "primary": {
+      "name": "Montserrat",
+      "type": "sans-serif",
+      "google_fonts_url": "https://fonts.google.com/specimen/Montserrat",
+      "weights_used": [400, 600, 700, 800],
+      "usage": "Body text, navigation, labels, captions, CTA buttons, all UI text. The workhorse font of the brand."
+    },
+    "display": {
+      "name": "Montagu Slab",
+      "type": "serif",
+      "google_fonts_url": "https://fonts.google.com/specimen/Montagu+Slab",
+      "weights_used": [400, 700],
+      "usage": "Large display headings (h2 level). Used for prominent section titles that need visual weight and contrast with the sans-serif body."
+    }
+  },
+  "fallbacks": {
+    "primary": "Montserrat, 'Montserrat Fallback', sans-serif",
+    "display": "'Montagu Slab', 'Montagu Slab Fallback', serif"
+  },
+  "styles": {
+    "navigation": {
+      "font": "Montserrat",
+      "transform": "UPPERCASE",
+      "weight": 600,
+      "letter_spacing": "normal",
+      "size": "14px"
+    },
+    "hero_label": {
+      "font": "Montserrat",
+      "transform": "UPPERCASE",
+      "weight": 400,
+      "notes": "Small label above main hero headline"
+    },
+    "hero_headline": {
+      "font": "Montserrat",
+      "transform": "UPPERCASE",
+      "weight": 800,
+      "notes": "Main hero headline in bold uppercase"
+    },
+    "section_heading": {
+      "font": "Montagu Slab or Montserrat",
+      "weight": 700,
+      "transform": "Mixed case",
+      "notes": "Large section titles like 'We improve your Mondays'"
+    },
+    "service_title": {
+      "font": "Montserrat",
+      "transform": "UPPERCASE",
+      "weight": 700,
+      "notes": "Service names in cards — all caps bold"
+    },
+    "body": {
+      "font": "Montserrat",
+      "weight": 400,
+      "size": "16px",
+      "line_height": "1.6"
+    },
+    "stat_number": {
+      "font": "Montserrat or Montagu Slab",
+      "weight": 700,
+      "size": "large",
+      "notes": "Big numbers like 18+, 300+, 12.000"
+    }
+  },
+  "notes": "The typographic system uses a clear dual-font strategy: Montserrat for everything functional and Montagu Slab for emotive display moments. All-caps Montserrat is used extensively for headers, navigation, and service labels, giving the brand a structured, professional feel."
+}

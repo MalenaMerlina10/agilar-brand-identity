@@ -1,0 +1,70 @@
+{
+  "brand": "Agilar",
+  "palette": {
+    "primary": {
+      "name": "Agilar Yellow",
+      "hex": "#FFC115",
+      "rgb": "rgb(255, 193, 21)",
+      "usage": "Main brand color. Used for logo squares, section backgrounds, CTA underlines, icon fills, accent bars, and key UI elements."
+    },
+    "primary_light": {
+      "name": "Agilar Yellow Light",
+      "hex": "#FFD24F",
+      "rgb": "rgb(255, 210, 79)",
+      "usage": "Lighter variant of the primary yellow. Used for hover states and gradient elements."
+    },
+    "dark": {
+      "name": "Agilar Dark Gray",
+      "hex": "#454647",
+      "rgb": "rgb(69, 70, 71)",
+      "usage": "Dark text and background elements. Footer and secondary sections."
+    },
+    "text": {
+      "name": "Black",
+      "hex": "#000000",
+      "rgb": "rgb(0, 0, 0)",
+      "usage": "Primary body text, headings, navigation labels, logo wordmark."
+    },
+    "white": {
+      "name": "White",
+      "hex": "#FFFFFF",
+      "rgb": "rgb(255, 255, 255)",
+      "usage": "Page backgrounds, header/navbar background, text on dark or yellow backgrounds."
+    },
+    "light_gray": {
+      "name": "Light Gray",
+      "hex": "#C0C1C1",
+      "rgb": "rgb(192, 193, 193)",
+      "usage": "Secondary text, dividers, muted elements."
+    },
+    "background_gray": {
+      "name": "Background Light Gray",
+      "hex": "#F2F2F2",
+      "rgb": "rgb(242, 242, 242)",
+      "usage": "Hero section background and subtle section alternation."
+    }
+  },
+  "combinations": [
+    {
+      "background": "#FFC115",
+      "text": "#000000",
+      "usage": "Main service sections, hero areas on inner pages"
+    },
+    {
+      "background": "#FFFFFF",
+      "text": "#000000",
+      "usage": "Navigation, cards, content sections"
+    },
+    {
+      "background": "#F2F2F2",
+      "text": "#000000",
+      "usage": "Homepage hero section"
+    },
+    {
+      "background": "#454647",
+      "text": "#FFFFFF",
+      "usage": "Footer and dark sections"
+    }
+  ],
+  "notes": "The Agilar Yellow (#FFC115) is the defining color of the brand. It dominates entire page sections and is used consistently as the primary brand signal across all touchpoints. Never use it as a small accent only — it works best in large fills."
+}
