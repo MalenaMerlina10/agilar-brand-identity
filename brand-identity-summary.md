@@ -3,6 +3,23 @@
 
 ---
 
+## ⚠️ Important Note on Sources
+
+This brand identity package combines two sources. **The website (agilar.com) is the most current reference** — the brand manual predates several visual updates.
+
+| Element | Trust this source |
+|---|---|
+| Color palette (Pantone/CMYK/HEX) | ✅ Brand manual (timeless) |
+| Logo construction & rules | ✅ Brand manual |
+| Maven Pro + Great Escape fonts | ✅ Brand manual |
+| Montserrat as corporate font | ✅ Both agree |
+| Montagu Slab display heading | ✅ Website (newer addition) |
+| Visual style, layout, tone | ✅ Website (current) |
+| Tagline "Improving Your Mondays" | ✅ Website (current) |
+| Merchandising / stationery specs | ⚠️ Brand manual (may be outdated) |
+
+---
+
 ## Who They Are
 **Agilar** is a global consultancy specializing in **organizational agility and change management**, founded in 2007 in Belgium. They help organizations adapt, collaborate better, and deliver more value through consulting, training, and digital tools.
 

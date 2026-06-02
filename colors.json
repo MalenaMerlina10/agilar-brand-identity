@@ -29,16 +29,16 @@
     "secondary_yellow_2": {
       "name": "Yellow Pale",
       "pantone": "Pantone 2005C",
-      "hex": "#FFE096",
-      "rgb": "R:255 G:224 B:~150",
+      "hex": "#FFE089",
+      "rgb": "R:255 G:224 B:137",
       "cmyk": "C:1% M:10% Y:55% K:0%",
       "usage": "Secondary/optional. Very light yellow tint for backgrounds."
     },
     "secondary_yellow_3": {
       "name": "Yellow Cream",
       "pantone": "Pantone 7506C",
-      "hex": "#FFF1C8",
-      "rgb": "R:255 G:241 B:~200",
+      "hex": "#FFF1C6",
+      "rgb": "R:255 G:241 B:198",
       "cmyk": "C:0% M:3% Y:25% K:0%",
       "usage": "Secondary/optional. Cream/off-white yellow for subtle warmth."
     },
@@ -53,7 +53,7 @@
     "secondary_gray_mid": {
       "name": "Mid Gray",
       "pantone": "Pantone 424C",
-      "hex": "#838384",
+      "hex": "#838484",
       "rgb": "R:131 G:132 B:~132",
       "cmyk": "C:51% M:42% Y:42% K:6%",
       "usage": "Secondary text, muted labels."
