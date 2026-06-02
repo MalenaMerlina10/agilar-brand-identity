@@ -11,13 +11,16 @@ The Agilar logo consists of two elements placed side by side:
 ## Symbol (Isotype)
 A grid of squares arranged in a 3-column, 3-row pattern with some cells absent, creating an asymmetric, dynamic composition. All squares filled with **Agilar Yellow (#FFC115 / Pantone 7548C)**.
 
-Approximate pattern (top-left origin):
+Exact pattern confirmed from SVG source (3 columns, reading left to right):
 ```
-█ █ █
-█ █ ·
-█ · ·
+Col 1  Col 2  Col 3
+  █      █      █
+  █      █      ·
+  █      ·      ·
 ```
-This progressive absence of squares suggests **growth, movement, and evolution** — reinforcing Agilar's themes of modularity, adaptability, and organizational building blocks.
+**6 squares total** — column 1 has 3, column 2 has 2, column 3 has 1. The progressive staircase pattern suggests **growth, movement, and evolution** — reinforcing Agilar's themes of modularity, adaptability, and organizational building blocks.
+
+SVG viewBox: `0 0 531.47 141` — each square is ~31.43px with 2.53px rounded corners (border-radius). Squares sit in a column-major layout with ~9px gaps.
 
 ---
 
